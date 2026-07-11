@@ -1,0 +1,18 @@
+Responde brevemente (2 a 4 líneas cada una) en un archivo aparte reflexion.md o como comentario al inicio de
+exercise.cpp:
+• 1. Explica con tus palabras la diferencia entre &edad (Parte 1) y el * usado al declarar int* pEdad. ¿Por
+qué el mismo símbolo * significa cosas distintas según dónde aparece?
+Respuesta: &edad obtiene la dirección de memoria que guarda el valor de la variable edad, mientras que el asterisco en int *pEdad forma parte y crea un apuntador hacia int.
+Lo que resalta la importancia de utilizar este símbolo (*) ya que en una declaración puede indicar tanto como un tipo apuntador hasta una desreferencia a un apuntador para cceder valores almacenados.
+• 2. En la Parte 3, ¿por qué la función que recibe la Figura "por valor" no logra cambiar el color original,
+pero la que recibe un Figura* sí? Describe (con palabras o un pequeño diagrama) qué ocurre en memoria
+en cada caso.
+Respuesta: Cuando la función recibe Figura f por valor, se crea una copia del objeto original y los cambios se hacen sobre esa copia y el objeto original permanece igual. 
+Pero cuando recibe Figura* pf, la función obtiene la dirección del objeto real y modifica directamente la memoria, por eso el color original sí cambia.
+• 3. Investiga el término "memory leak" (fuga de memoria) y explica por qué puede ocurrir en la Parte 5 si
+olvidas el delete, y por qué ese problema no existe en Python.
+Respuesta: Un memory leak ocurre cuando se reserva memoria con el término new y esta no se destruye o libera por medio del término delete.
+En Python esto no ocurre porque el recolector de basura libera automáticamente los objetos que ya no tienen referencis
+• 4. pf1->getX() y (*pf1).getX() hacen exactamente lo mismo. ¿Cuál te parece más legible? ¿Por qué crees
+que C++ ofrece el operador -> como atajo?
+Respuesta: La primera opción parece más legible porque es más corto, gracias a que c++ usa el operador -> como un atajo para llegar al miembro del objeto apuntado por ese apuntador de una manera más sencilla y clara.
