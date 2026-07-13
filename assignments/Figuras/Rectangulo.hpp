@@ -11,9 +11,11 @@ class Rectangulo : public Figura{
     Rectangulo(int, int);
     Rectangulo(int, int, std::string);
     int perimetro();
-    void dibuja();
+    //void dibuja();
     int getLargo();
     void setLargo(int);
     int getAncho();
     void setAncho(int);
+    std::string dibuja() override;
+    double area() override;
 };

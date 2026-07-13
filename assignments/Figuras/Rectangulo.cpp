@@ -45,8 +45,16 @@ int Rectangulo::getAncho(){
     return ancho;
 }
 
-void Rectangulo::dibuja(){
+/*void Rectangulo::dibuja(){
     std::cout << "Soy un rectángulo de color " << getColor() << " con el centro en (" <<std::to_string(getX())<< "," <<
     std::to_string(getY()) << ") de largo = " << std::to_string(largo) << " y de ancho de = "
     << std::to_string(ancho) << " y con un perímetro de " << std::to_string(perimetro()) << "." << std::endl;
+}*/
+
+std::string Rectangulo::dibuja(){
+    return "Soy un rectangulo";
+}
+
+double Rectangulo::area() {
+    return largo * ancho;
 }

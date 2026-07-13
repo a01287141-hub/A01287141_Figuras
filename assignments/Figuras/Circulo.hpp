@@ -12,5 +12,7 @@ class Circulo : public Figura{
     void setRadio(int);
     int getRadio() const;
     double circunferencia();
-    void dibuja();
+    //void dibuja();
+    std::string dibuja() override;
+    double area() override;
 };
